@@ -19,10 +19,10 @@
 
 <br>
 
-![Availability](https://img.shields.io/badge/Summer_2027_Internship-CPT_·_Jun_21_to_Sep_11,_2027-0F9B8E?style=flat-square)
+![Availability](https://img.shields.io/badge/Summer_2027_Internship-CPT_·_Jun_14_to_Sep_11,_2027-0F9B8E?style=flat-square)
 ![Full-time](https://img.shields.io/badge/Full--time-From_Jan_2028_(OPT)-0B3954?style=flat-square)
 ![Award](https://img.shields.io/badge/🏆_Winner-AI_Safety_Track,_AWS_Cloud_Hacks_2026-B8842A?style=flat-square)
-![GPA](https://img.shields.io/badge/GPA-3.663_·_Dean's_Honor_List_×4-0A7EA4?style=flat-square)
+![GPA](https://img.shields.io/badge/GPA-3.70_·_Dean's_Honor_List_×5-0A7EA4?style=flat-square)
 
 </div>
 
@@ -34,7 +34,7 @@
 
 | 🏆 **100%** | 🧪 **44** | 🏷️ **300+** | 📈 **~91%** | 🧑‍🏫 **30+** |
 |:---:|:---:|:---:|:---:|:---:|
-| injected high-risk scenarios detected in testing<br><sub>GlassBoxAI</sub> | automated tests across poisoning and staleness scenarios<br><sub>IMMUNE</sub> | labeled integrity violations used to cut false positives<br><sub>hyrAI</sub> | accuracy on 10,000+ articles<br><sub>NLP research</sub> | students supported as a Learning Assistant<br><sub>ICS 31</sub> |
+| injected high-risk scenarios detected in testing<br><sub>GlassBoxAI</sub> | automated tests across poisoning and staleness scenarios<br><sub>IMMUNE</sub> | labeled integrity violations used to cut false positives<br><sub>hyrAI project</sub> | accuracy on 10,000+ articles<br><sub>NLP research</sub> | students supported as a Learning Assistant<br><sub>ICS 31</sub> |
 
 </div>
 
@@ -42,13 +42,14 @@
 
 ## 👩‍💻 About Me
 
-I am a CS senior at UC Irvine specializing in **Intelligent Systems**, with a minor in **Statistics** (GPA 3.663, Dean's Honor List for four terms). I care about building software that works correctly under real conditions, not only in a demo.
+I am a CS senior at UC Irvine specializing in **Intelligent Systems**, with a minor in **Statistics** (GPA 3.70, Dean's Honor List for five terms). I care about building software that works correctly under real conditions, not only in a demo.
 
-My work spans agentic AI safety, backend engineering, NLP pipelines, cloud services and full-stack development. I won the **AI Safety Track at AWS Cloud Hacks 2026** with GlassBoxAI, built **IMMUNE** with my team at the UC Berkeley AI Hackathon 2026, led a first-time team at **ZotHacks 2026**, worked as an **AI Software Engineer at hyrAI** reducing false-positive flags on an AI interview platform, and did research at **UCI Calit2 SMART ITAC**.
+My work spans agentic AI safety, backend engineering, NLP pipelines, cloud services and full-stack development. I won the **AI Safety Track at AWS Cloud Hacks 2026** with GlassBoxAI, built **IMMUNE** with my team at the UC Berkeley AI Hackathon 2026, led a first-time team at **ZotHacks 2026**, worked on an **AI interview integrity project with hyrAI / SkillJourney** to reduce false-positive flags on an AI interview platform, and did research at **UCI Calit2 SMART ITAC**.
 
 **Currently:**
 
 - 🧑‍🏫 Learning Assistant for ICS 31 (Python) at UC Irvine
+- 🛠️ Building **AgentTrace**, an agent tracing project (in progress)
 - 📚 Completing the Machine Learning Specialization (Andrew Ng, Coursera)
 - 🎯 Seeking Summer 2027 software engineering and AI/ML internships
 - ✍️ Writing about my work on [dev.to](https://dev.to/siddhi_prajapati_6eb49986/immune-deterministic-memory-attribution-for-ai-agents-using-delta-debugging-lb2)
@@ -74,7 +75,7 @@ My work spans agentic AI safety, backend engineering, NLP pipelines, cloud servi
 | Category | Skills |
 |---|---|
 | **Languages** | Python · Java · C · C++ · SQL (PostgreSQL) · JavaScript · HTML/CSS · R |
-| **Concepts** | Object-Oriented Programming · Data Structures · Algorithms · Unit Testing |
+| **Concepts** | Object-Oriented Programming · Data Structures · Algorithms · Data Modeling · SDLC · Unit Testing · Documentation |
 | **Backend and Frameworks** | Node.js · Express.js · Flask · React · REST APIs · MongoDB · PostgreSQL · SQLite · Redis · Firebase |
 | **AI / ML** | Machine Learning · LLMs · NLP · AI Agents · Vector Search · scikit-learn · NumPy · Pandas · LangGraph · FastMCP · Redis RediSearch · Arize Phoenix |
 | **Cloud and DevOps** | AWS Lambda · Amazon Bedrock · Anthropic Claude API · Vertex AI · Docker · GitHub Actions · CI/CD · OpenTelemetry |
@@ -122,27 +123,41 @@ A real-time AI safety observability platform for a Smart Stadium Simulator, buil
 ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-A deterministic memory integrity system for AI agents, addressing **OWASP ASI06 memory poisoning**. It proves which memory caused a wrong answer without using another LLM as a judge.
+A deterministic memory integrity system for AI agents, addressing **OWASP ASI06 memory poisoning**. It identifies which memory caused a wrong answer without using another LLM as a judge.
 
-**The core problem:** When an agent answers wrongly because of a poisoned memory, how do you prove which memory was responsible? Our first approach (remove one memory at a time) failed when the poison was redundant. The fix was **ddmin delta debugging**, which finds the minimal set of memories whose removal corrects the answer.
+**The core problem:** When an agent answers wrongly because of a poisoned memory, how do you identify which memory was responsible? Our first approach (remove one memory at a time) failed when the poison was redundant. The fix was **ddmin delta debugging**, which finds the minimal set of memories whose removal corrects the answer.
 
 ```text
   User query ──► Agent (LangGraph) ──► Memory store (Redis KNN, RediSearch FLAT, cosine)
                        │                         ▲
                  wrong answer?                   │  quarantine poisoned IDs
                        ▼                         │
-        Counterfactual replay + ddmin ──► minimal guilty memory set
+        Counterfactual replay + ddmin ──► minimal compromised memory set
                        │
              Phoenix / OpenTelemetry traces · Sentry incidents
 ```
 
 **Architecture:**
 - Quarantine is enforced at the **Redis KNN vector index level** (RediSearch FLAT index, cosine distance), so poisoned memories cannot be retrieved
-- **Counterfactual replay and ddmin delta debugging** to isolate the minimal guilty memory set
+- **Counterfactual replay and ddmin delta debugging** to isolate the minimal compromised memory set
 - **Arize Phoenix and OpenTelemetry** for trace visibility, **Sentry** for incident reporting and a **LangGraph BaseStore adapter** for agent memory
 - **44 tests** across single-poison, redundant-poison and staleness-rot scenarios
 
 📝 [**Read the write-up on dev.to**](https://dev.to/siddhi_prajapati_6eb49986/immune-deterministic-memory-attribution-for-ai-agents-using-delta-debugging-lb2) · 🏁 [**Devpost**](https://devpost.com/software/immunify-dnv043)
+
+---
+
+### 🔭 AI Interview Integrity Project
+> **hyrAI / SkillJourney · Aug 2026 – Sep 2026**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Precision-Recall](https://img.shields.io/badge/Precision--Recall_Analysis-0B3954?style=flat-square)
+![Threshold Tuning](https://img.shields.io/badge/Threshold_Tuning-0F9B8E?style=flat-square)
+
+*hyrAI builds AI-powered interview and proctoring systems for hiring.*
+
+- Built a labeled dataset of **300+ flagged integrity violations** with ground-truth annotations separating genuine violations from false alarms, and used it to **reduce false-positive flags** on an AI voice and video interview platform
+- Ran **precision-recall analysis and threshold tuning** in Python to improve detection accuracy while preserving recall on real violations
 
 ---
 
@@ -200,17 +215,6 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 ## 💼 Experience
 
 <details open>
-<summary><b>🤖 AI Software Engineer</b> · hyrAI / SkillJourney · Aug 2026 – Sep 2026 · Remote</summary>
-<br>
-
-*hyrAI builds AI-powered interview and proctoring systems for hiring.*
-
-- Built a labeled dataset of **300+ flagged integrity violations** with ground-truth annotations separating genuine violations from false alarms, and used it to debug and **reduce false-positive flags** on an AI voice and video interview platform
-- Ran **precision-recall analysis and threshold tuning** in Python to improve detection accuracy while preserving recall on real violations
-
-</details>
-
-<details open>
 <summary><b>🔬 Undergraduate Research Assistant, VR & AI Systems</b> · UCI Calit2 SMART ITAC · Apr 2026 – Jun 2026 · Irvine, CA</summary>
 <br>
 
@@ -234,9 +238,6 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 <details>
 <summary><b>💻 Earlier internships</b> (click to expand)</summary>
 <br>
-
-**Summer Programming Intern, C, C++ and Java** · dg8ly, The School of Digital Mastery · Aug 2025 · Remote
-- Built Student Records, Bank Management and Library Management systems in C/C++ and Java, applying OOP, file handling and modular design
 
 **Open-Source Development Intern** · BizzAppDev Systems Pvt. Ltd. · Jul 2023 – Aug 2023 · Remote
 - Contributed backend modules to an open-source Python/XML codebase on PostgreSQL, following modular design patterns and REST API conventions with a distributed team
@@ -263,10 +264,9 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 **University of California, Irvine**, Donald Bren School of ICS<br>
 B.S. Computer Science, Intelligent Systems specialization · Minor in Statistics · Sep 2024 – Dec 2027
 
-- **GPA:** 3.663 / 4.0
-- **Dean's Honor List:** Fall 2024 · Winter 2025 · Winter 2026 · Spring 2026
-- **Coursework:** Artificial Intelligence (A), Information Retrieval (A+), Design and Analysis of Algorithms, Data Structures (A-), Systems Programming in C/C++, Linear Algebra (A+), Discrete Math (A), Statistics (A-)
-- **In progress:** Data Management (CS 122A), Probability in Computer Science (CS 177), Machine Learning and Data Mining (CS 178)
+- **GPA:** 3.70 / 4.0
+- **Dean's Honor List:** Fall 2024 · Winter 2025 · Winter 2026 · Spring 2026 · Fall 2026
+- **Coursework:** Machine Learning and Data Mining (A), Artificial Intelligence (A), Information Retrieval (A+), Probability in Computer Science (A+), Data Management (A), Data Structures (A-), Linear Algebra (A+), Discrete Math (A), Statistics (A-), Design and Analysis of Algorithms, Systems Programming in C/C++
 
 </td>
 </tr>
@@ -282,6 +282,7 @@ B.S. Computer Science, Intelligent Systems specialization · Minor in Statistics
 | AI Prompting for Everyone | DeepLearning.AI | Jul 2026 |
 | Node.js Certification | Scaler Topics | May 2026 |
 | Mastering Generative AI for Software Development | IBM edX | Mar 2026 |
+| C, C++ and Java Programming (28-hour course) | dg8ly, The School of Digital Mastery | Aug 2025 |
 | CS50x: Introduction to Computer Science | HarvardX (verified) | Jul 2025 |
 | Object-Oriented Programming in Java | Georgia Tech / Coursera | |
 | UX Design Fundamentals | Georgia Tech | |
@@ -302,7 +303,7 @@ B.S. Computer Science, Intelligent Systems specialization · Minor in Statistics
 ## 🏅 Honors and Awards
 
 - 🏆 **Winner, AI Safety Track, AWS Cloud Hacks 2026** (GlassBoxAI)
-- 🎓 **Dean's Honor List**, UC Irvine, four terms
+- 🎓 **Dean's Honor List**, UC Irvine, five terms
 - 🛡️ **UC Berkeley AI Hackathon 2026** (IMMUNE, published on dev.to)
 - 🥇 Certificate of Merit, 17th Sheikh Zayed Memorial Education Award (2022)
 - ➗ Mathematics Perfect Score, CBSE UAE Sahodaya Academic Excellence Honor (2022)
