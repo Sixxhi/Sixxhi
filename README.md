@@ -3,7 +3,7 @@
 # Hi 👋, I'm Siddhi Prajapati
 
 <a href="https://sixxhi.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=0F9B8E&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+AI+Systems+%C2%B7+Backend;Building+reliable%2C+observable+AI+agents;AWS+Cloud+Hacks+2026+Winner+%C2%B7+AI+Safety+Track;Open+to+Summer+2027+SWE+and+AI%2FML+internships" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=0F9B8E&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+AI+Systems+%C2%B7+Backend;Building+reliable%2C+observable+AI+agents;Built+AgentTrace+and+PromptShield;AWS+Cloud+Hacks+2026+Winner+%C2%B7+AI+Safety+Track;Open+to+Summer+2027+SWE+and+AI%2FML+internships" alt="Typing intro" />
 </a>
 
 **Computer Science Senior · University of California, Irvine · Expected December 2027**
@@ -15,7 +15,7 @@
 <a href="https://github.com/Sixxhi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="mailto:siddhi2277@gmail.com"><img src="https://img.shields.io/badge/Email-0B3954?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://dev.to/siddhi_prajapati_6eb49986/immune-deterministic-memory-attribution-for-ai-agents-using-delta-debugging-lb2"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="dev.to"/></a>
-<a href="https://sixxhi.github.io/Siddhi_Prajapati_Resume_2027_FINAL.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0A7EA4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+<a href="https://sixxhi.github.io/Siddhi_Prajapati_Resume_2027.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0A7EA4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 
 <br>
 
@@ -32,9 +32,9 @@
 
 <div align="center">
 
-| 🏆 **100%** | 🧪 **44** | 🏷️ **300+** | 📈 **~91%** | 🧑‍🏫 **30+** |
-|:---:|:---:|:---:|:---:|:---:|
-| injected high-risk scenarios detected in testing<br><sub>GlassBoxAI</sub> | automated tests across poisoning and staleness scenarios<br><sub>IMMUNE</sub> | labeled integrity violations used to cut false positives<br><sub>hyrAI project</sub> | accuracy on 10,000+ articles<br><sub>NLP research</sub> | students supported as a Learning Assistant<br><sub>ICS 31</sub> |
+| 🎯 **0.966** | 🧪 **61** | 🏆 **100%** | 🛡️ **44** | 🏷️ **300+** | 📈 **~91%** |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| held-out F1 with fine-tuned DistilBERT (vs 0.835 baseline)<br><sub>PromptShield</sub> | automated tests, 89% coverage, CI on Python 3.10 to 3.14<br><sub>AgentTrace</sub> | injected high-risk scenarios detected in testing<br><sub>GlassBoxAI (team)</sub> | automated tests across poisoning and staleness scenarios<br><sub>IMMUNE</sub> | labeled integrity violations analyzed for false flags<br><sub>hyrAI project</sub> | accuracy on 10,000+ articles<br><sub>NLP research</sub> |
 
 </div>
 
@@ -44,12 +44,12 @@
 
 I am a CS senior at UC Irvine specializing in **Intelligent Systems**, with a minor in **Statistics** (GPA 3.70, Dean's Honor List for five terms). I care about building software that works correctly under real conditions, not only in a demo.
 
-My work spans agentic AI safety, backend engineering, NLP pipelines, cloud services and full-stack development. I won the **AI Safety Track at AWS Cloud Hacks 2026** with GlassBoxAI, built **IMMUNE** with my team at the UC Berkeley AI Hackathon 2026, led a first-time team at **ZotHacks 2026**, worked on an **AI interview integrity project with hyrAI / SkillJourney** to reduce false-positive flags on an AI interview platform, and did research at **UCI Calit2 SMART ITAC**.
+Recently I built **AgentTrace**, a toolkit that replays AI agent failures offline, and **PromptShield**, a PyTorch prompt-injection classifier. My work spans agentic AI safety, backend engineering, NLP pipelines, cloud services and full-stack development. I won the **AI Safety Track at AWS Cloud Hacks 2026** with GlassBoxAI, built **IMMUNE** with my team at the UC Berkeley AI Hackathon 2026, led a first-time team at **ZotHacks 2026**, worked on an **AI interview integrity project with hyrAI / SkillJourney** analyzing false-positive flags on an AI interview platform, and did research at **UCI Calit2 SMART ITAC**.
 
 **Currently:**
 
 - 🧑‍🏫 Learning Assistant for ICS 31 (Python) at UC Irvine
-- 🛠️ Building **AgentTrace**, an agent tracing project (in progress)
+- 🛠️ Released **[AgentTrace v0.1.0](https://github.com/Sixxhi/AgentTrace)** and **[PromptShield v0.1.0](https://github.com/Sixxhi/PromptShield)**
 - 📚 Completing the Machine Learning Specialization (Andrew Ng, Coursera)
 - 🎯 Seeking Summer 2027 software engineering and AI/ML internships
 - ✍️ Writing about my work on [dev.to](https://dev.to/siddhi_prajapati_6eb49986/immune-deterministic-memory-attribution-for-ai-agents-using-delta-debugging-lb2)
@@ -60,9 +60,9 @@ My work spans agentic AI safety, backend engineering, NLP pipelines, cloud servi
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,r,postgres&theme=light" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,r,postgres,pytorch&theme=light" alt="Languages"/>
 <br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,react,vite,mongodb,sqlite,redis,firebase&theme=light" alt="Backend and frameworks"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,react,nextjs,vite,mongodb,sqlite,redis,firebase&theme=light" alt="Backend and frameworks"/>
 <br>
 <img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,github,cmake,figma,threejs,vscode,vercel&theme=light" alt="Cloud and tools"/>
 
@@ -77,9 +77,9 @@ My work spans agentic AI safety, backend engineering, NLP pipelines, cloud servi
 | **Languages** | Python · Java · C · C++ · SQL (PostgreSQL) · JavaScript · HTML/CSS · R |
 | **Concepts** | Object-Oriented Programming · Data Structures · Algorithms · Data Modeling · SDLC · Unit Testing · Documentation |
 | **Backend and Frameworks** | Node.js · Express.js · Flask · React · REST APIs · MongoDB · PostgreSQL · SQLite · Redis · Firebase |
-| **AI / ML** | Machine Learning · LLMs · NLP · AI Agents · Vector Search · scikit-learn · NumPy · Pandas · LangGraph · FastMCP · Redis RediSearch · Arize Phoenix |
+| **AI / ML** | PyTorch · DistilBERT (fine-tuning) · Machine Learning · LLMs · NLP · AI Agents · Vector Search · scikit-learn · NumPy · Pandas · LangGraph · FastMCP · Redis RediSearch · Arize Phoenix |
 | **Cloud and DevOps** | AWS Lambda · Amazon Bedrock · Anthropic Claude API · Vertex AI · Docker · GitHub Actions · CI/CD · OpenTelemetry |
-| **Tools** | Git · GitHub · CMake · GoogleTest · Figma · Three.js · VS Code |
+| **Tools** | Git · GitHub · pytest · CMake · GoogleTest · Figma · Three.js · VS Code |
 
 </details>
 
@@ -87,11 +87,56 @@ My work spans agentic AI safety, backend engineering, NLP pipelines, cloud servi
 
 ## 🚀 Featured Projects
 
+### 🔁 AgentTrace: Record, Replay and Debug AI Agents
+> **Personal project · v0.1.0 · Dec 2026** · [Repository](https://github.com/Sixxhi/AgentTrace)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+A Python toolkit that makes AI agent failures reproducible. It records model and tool calls at the execution boundary into versioned JSON traces, then replays a failure offline with **zero live calls**.
+
+- **Fail-closed replay:** if a recorded step or input does not match, replay stops instead of quietly calling the live model
+- **Regression checks for CI:** caught **2/2 seeded regressions** (schema and behavior) with nonzero exit codes
+- **Integrations:** LangGraph record and replay, OpenTelemetry span export and pytest fixtures
+- **Root-cause search:** delta debugging over controlled re-executions to find the smallest context that still triggers a failure
+- **Privacy:** input allowlisting, credential-field detection and exception-message exclusion
+- **61 tests, 89% coverage**, CI on Python 3.10 to 3.14
+
+```text
+  agent ──► recorder (allowlist, fingerprint) ──► JSON trace
+  trace ──► offline replay (0 live calls, fail closed)
+  fresh run ──► behavior contract ──► CI exit code
+  trace ──► OpenTelemetry spans
+```
+
+---
+
+### 🧠 PromptShield: Prompt-Injection Classifier
+> **Personal project · v0.1.0 · Dec 2026** · [Repository](https://github.com/Sixxhi/PromptShield)
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/DistilBERT-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+A defensive classifier that compares three models on one pinned dataset: a TF-IDF and logistic regression baseline, a **PyTorch EmbeddingBag model trained from scratch** and a **fine-tuned multilingual DistilBERT**.
+
+- Leakage-safe splits, thresholds chosen on validation data only, test set scored once
+- **0.966 held-out F1** with DistilBERT, compared with **0.835** for the baseline on the same test split
+- Local dashboard and CLI, with separate rule-based review checks kept out of the model metrics
+- 20 tests and CI. A portfolio prototype, not a production security control
+
+---
+
 ### 🏆 GlassBoxAI: Agentic AI Safety Observability Platform
 > **Winner, AI Safety Track, AWS Cloud Hacks 2026**
 
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 ![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -101,12 +146,12 @@ My work spans agentic AI safety, backend engineering, NLP pipelines, cloud servi
 A real-time AI safety observability platform for a Smart Stadium Simulator, built by a team of four in 24 hours. It monitors agent reasoning chains, safety scores, tool-call traces and critical system alerts.
 
 **What I built:**
-- **The backend:** AWS Lambda functions, Amazon Bedrock pipelines for agent reasoning and automated judging, safety scoring logic and alert propagation
-- **The frontend:** an interactive Three.js globe and stadium visualization with a dark-mode UI designed in Figma
-- **CI:** a GitHub Actions pipeline that runs automated tests against the Lambda endpoints on every push
+- **The dashboard:** the Next.js and Three.js globe and stadium audit dashboard, with a dark-mode UI designed in Figma
 - **Bug caught before demo:** a critical Bedrock API parsing bug found through live endpoint testing. The AI-generated code assumed flat JSON, but Bedrock nests its output inside a content array
 
-> ✅ **Result:** Detected **100% of injected high-risk scenarios in testing** with zero false negatives.
+**Built by teammates:** the AWS Lambda backend, Bedrock pipelines, safety scoring and CI. [Repository](https://github.com/Sixxhi/GlassBox-AI-AWS-Cloud-Hacks-2026)
+
+> ✅ **Team result:** Detected **100% of injected high-risk scenarios in testing** with zero false negatives.
 
 ---
 
@@ -156,8 +201,10 @@ A deterministic memory integrity system for AI agents, addressing **OWASP ASI06 
 
 *hyrAI builds AI-powered interview and proctoring systems for hiring.*
 
-- Built a labeled dataset of **300+ flagged integrity violations** with ground-truth annotations separating genuine violations from false alarms, and used it to **reduce false-positive flags** on an AI voice and video interview platform
-- Ran **precision-recall analysis and threshold tuning** in Python to improve detection accuracy while preserving recall on real violations
+- Studied the proctoring pipeline and listed each violation type with its trigger condition and threshold
+- Built a labeled dataset of **300+ flagged integrity violations** and measured **precision, recall and false-positive rate** for each violation type
+- Ran **threshold experiments with precision-recall curves** in Python, pandas and Jupyter, and recommended settings to reduce false flags while still catching real violations
+- Investigated a real case where a candidate reading the question aloud was flagged for a second voice
 
 ---
 
@@ -262,7 +309,7 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 <td>
 
 **University of California, Irvine**, Donald Bren School of ICS<br>
-B.S. Computer Science, Intelligent Systems specialization · Minor in Statistics · Sep 2024 – Dec 2027
+B.S. Computer Science, Intelligent Systems specialization · Minor in Statistics · Sep 2024 – Expected Dec 2027
 
 - **GPA:** 3.70 / 4.0
 - **Dean's Honor List:** Fall 2024 · Winter 2025 · Winter 2026 · Spring 2026 · Fall 2026
