@@ -313,7 +313,7 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 **Software Development Intern** · SUPROS · Jun 2023 – Jul 2023 · Remote
 - Built and tested software modules using test-driven debugging, refactoring and modular design
 
-**Technology & Data Analytics Intern** · cult.fit / Samsonite Projects · Jul 2023 · Remote
+**Technology & Data Analytics Intern** · Clever Harvey (projects for cult.fit and Samsonite) · Jul 2023 · Remote
 - Prototyped a mobile wellness app in Thunkable with onboarding, goal tracking and accessibility-first UX
 - Built Google Data Studio dashboards with dynamic segmentation to surface business trends
 
