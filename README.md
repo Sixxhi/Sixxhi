@@ -3,7 +3,7 @@
 # Hi 👋, I'm Siddhi Prajapati
 
 <a href="https://sixxhi.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=0F9B8E&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+AI+Systems+%C2%B7+Backend;Building+reliable%2C+observable+AI+agents;Built+AgentTrace+and+PromptShield;AWS+Cloud+Hacks+2026+Winner+%C2%B7+AI+Safety+Track;Open+to+Summer+2027+SWE+and+AI%2FML+internships" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=0F9B8E&center=true&vCenter=true&width=640&lines=Software+Engineer+%C2%B7+AI%2FML+%C2%B7+Backend+%26+Full-Stack;Building+reliable%2C+observable+AI+agents;Built+AgentTrace%2C+AIBuddy+and+PromptShield;AWS+Cloud+Hacks+2026+Winner+%C2%B7+AI+Safety+Track;Open+to+Summer+2027+SWE+and+AI%2FML+internships" alt="Typing intro" />
 </a>
 
 **Computer Science Senior · University of California, Irvine · Expected December 2027**
@@ -34,7 +34,7 @@
 
 | 🎯 **0.966** | 🧪 **61** | 🏆 **100%** | 🛡️ **44** | 🏷️ **300+** | 📈 **~91%** |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| held-out F1 with fine-tuned DistilBERT (vs 0.835 baseline)<br><sub>PromptShield</sub> | automated tests, 89% coverage, CI on Python 3.10 to 3.14<br><sub>AgentTrace</sub> | injected high-risk scenarios detected in testing<br><sub>GlassBoxAI (team)</sub> | automated tests across poisoning and staleness scenarios<br><sub>IMMUNE</sub> | labeled integrity violations analyzed for false flags<br><sub>hyrAI project</sub> | accuracy on 10,000+ articles<br><sub>NLP research</sub> |
+| held-out F1 with fine-tuned DistilBERT (vs 0.835 baseline)<br><sub>PromptShield</sub> | automated tests, 89% coverage, CI on Python 3.10 to 3.14<br><sub>AgentTrace</sub> | injected high-risk scenarios detected in testing<br><sub>GlassBoxAI (team)</sub> | automated tests across poisoning and staleness scenarios<br><sub>IMMUNE</sub> | labeled integrity violations analyzed for false flags<br><sub>hyrAI project</sub> | BERT accuracy on 10,000+ articles, after a leakage fix<br><sub>NLP research</sub> |
 
 </div>
 
@@ -44,12 +44,13 @@
 
 I am a CS senior at UC Irvine specializing in **Intelligent Systems**, with a minor in **Statistics** (GPA 3.70, Dean's Honor List for five terms). I care about building software that works correctly under real conditions, not only in a demo.
 
-Recently I built **AgentTrace**, a toolkit that replays AI agent failures offline, and **PromptShield**, a PyTorch prompt-injection classifier. My work spans agentic AI safety, backend engineering, NLP pipelines, cloud services and full-stack development. I won the **AI Safety Track at AWS Cloud Hacks 2026** with GlassBoxAI, built **IMMUNE** with my team at the UC Berkeley AI Hackathon 2026, led a first-time team at **ZotHacks 2026**, worked on an **AI interview integrity project with hyrAI / SkillJourney** analyzing false-positive flags on an AI interview platform, and did research at **UCI Calit2 SMART ITAC**.
+Recently I built **AgentTrace**, a toolkit that replays AI agent failures offline, **PromptShield**, a prompt-injection detection system, and the Python engine for **AIBuddy**, an offline agentic AI developer platform (a project for Aroneu GmbH & Co. KG). My work spans agentic AI safety, backend engineering, NLP pipelines, cloud services and full-stack development. My team won the **AI Safety Track at AWS Cloud Hacks 2026** with GlassBoxAI, built **IMMUNE** with my team at the UC Berkeley AI Hackathon 2026, led a first-time team at **ZotHacks 2026**, worked on an **AI interview integrity project with hyrAI / SkillJourney** analyzing false-positive flags on an AI interview platform, and did research at **UCI Calit2 SMART ITAC**.
 
 **Currently:**
 
 - 🧑‍🏫 Learning Assistant for ICS 31 (Python) at UC Irvine
 - 🛠️ Released **[AgentTrace v0.1.0](https://github.com/Sixxhi/AgentTrace)** and **[PromptShield v0.1.0](https://github.com/Sixxhi/PromptShield)**
+- 🤖 Co-developing **AIBuddy**, an offline agentic AI developer platform, as a project for Aroneu GmbH & Co. KG (Dec 2026 – Jan 2027)
 - 📚 Completing the Machine Learning Specialization (Andrew Ng, Coursera)
 - 🎯 Seeking Summer 2027 software engineering and AI/ML internships
 - ✍️ Writing about my work on [dev.to](https://dev.to/siddhi_prajapati_6eb49986/immune-deterministic-memory-attribution-for-ai-agents-using-delta-debugging-lb2)
@@ -76,10 +77,10 @@ Recently I built **AgentTrace**, a toolkit that replays AI agent failures offlin
 |---|---|
 | **Languages** | Python · Java · C · C++ · SQL (PostgreSQL) · JavaScript · HTML/CSS · R |
 | **Concepts** | Object-Oriented Programming · Data Structures · Algorithms · Data Modeling · SDLC · Unit Testing · Documentation |
-| **Backend and Frameworks** | Node.js · Express.js · Flask · React · REST APIs · MongoDB · PostgreSQL · SQLite · Redis · Firebase |
-| **AI / ML** | PyTorch · DistilBERT (fine-tuning) · Machine Learning · LLMs · NLP · AI Agents · Vector Search · scikit-learn · NumPy · Pandas · LangGraph · FastMCP · Redis RediSearch · Arize Phoenix |
+| **Backend and Frameworks** | Node.js · Express.js · Flask · FastAPI · React · Next.js · REST APIs · MongoDB · PostgreSQL · SQLite · Redis · Firebase |
+| **AI / ML** | PyTorch · BERT and DistilBERT (fine-tuning) · RAG · Machine Learning · LLMs · NLP · AI Agents · Local LLMs (Ollama) · Vector Search · scikit-learn · NumPy · Pandas · LangGraph · FastMCP · Redis RediSearch · Arize |
 | **Cloud and DevOps** | AWS Lambda · Amazon Bedrock · Anthropic Claude API · Vertex AI · Docker · GitHub Actions · CI/CD · OpenTelemetry |
-| **Tools** | Git · GitHub · pytest · CMake · GoogleTest · Figma · Three.js · VS Code |
+| **Tools** | Git · GitHub · pytest · CMake · GoogleTest · Tree-sitter · NetworkX · Figma · Three.js · VS Code |
 
 </details>
 
@@ -114,7 +115,26 @@ A Python toolkit that makes AI agent failures reproducible. It records model and
 
 ---
 
-### 🧠 PromptShield: Prompt-Injection Classifier
+### 🤖 AIBuddy: Agentic AI Developer Platform
+> **Project for Aroneu GmbH & Co. KG · Team of two · Dec 2026 – Jan 2027** · Private repository
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tree-sitter](https://img.shields.io/badge/Tree--sitter-0B3954?style=flat-square)
+![NetworkX](https://img.shields.io/badge/NetworkX-2C6E49?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama_(local_LLMs)-000000?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+An offline, privacy-first developer platform with **5 workflows**: code Q&A, multi-step reasoning, code review, JUnit test generation and architecture documentation.
+
+**What I built:**
+- **The Python engine for Java code:** Tree-sitter parsing, polymorphic call resolution and a NetworkX dependency graph for change impact analysis
+- **Impact analysis:** traced **14 potentially impacted methods** from one change in Spring PetClinic
+- **Git diff analysis, bug detection and JUnit generation** with local LLMs
+- **263 engine tests at 89% coverage**
+
+---
+
+### 🧠 PromptShield: AI Prompt-Injection Detection System
 > **Personal project · v0.1.0 · Dec 2026** · [Repository](https://github.com/Sixxhi/PromptShield)
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -132,7 +152,7 @@ A defensive classifier that compares three models on one pinned dataset: a TF-ID
 ---
 
 ### 🏆 GlassBoxAI: Agentic AI Safety Observability Platform
-> **Winner, AI Safety Track, AWS Cloud Hacks 2026**
+> **Winner, AI Safety Track, AWS Cloud Hacks 2026 · Apr 2026 · Team of four**
 
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
 ![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
@@ -156,7 +176,7 @@ A real-time AI safety observability platform for a Smart Stadium Simulator, buil
 ---
 
 ### 🛡️ IMMUNE: Deterministic Memory Integrity for AI Agents
-> **UC Berkeley AI Hackathon 2026 · Team project**
+> **UC Berkeley AI Hackathon 2026 · Jun 2026 · Team project**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis_RediSearch-DC382D?style=flat-square&logo=redis&logoColor=white)
@@ -209,7 +229,7 @@ A deterministic memory integrity system for AI agents, addressing **OWASP ASI06 
 ---
 
 ### 📚 ZotStudy: UCI Study Session Finder (Team Lead)
-> **ZotHacks 2026**
+> **ZotHacks 2026 · Oct 2026**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -222,7 +242,7 @@ A web app to find, create and join UCI study sessions. I led a first-time hackat
 ---
 
 ### 🧑‍💻 CodeCraftHub: AI-Augmented Developer Learning Platform
-> **IBM edX capstone**
+> **IBM edX capstone · Mar 2026**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
@@ -236,7 +256,7 @@ A developer learning platform with modular REST APIs, Docker containerization an
 ---
 
 ### 👗 Forager: Sustainable AI Fashion Assistant
-> **IrvineHacks 2025**
+> **IrvineHacks 2025 · Mar 2025**
 
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -251,9 +271,9 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 
 | Project | Stack | What it does |
 |---|---|---|
-| **Data Structures and Algorithms Labs** | C++ · GoogleTest · CMake | ArrayList, LinkedList, circular queue, QueueStack and sorting algorithms using object-oriented design, tested with GoogleTest through CMake |
-| **Python Systems Projects** | Python · SQLite · Tkinter | A discrete-event alert propagation simulator, a SQLite-backed airport database engine with a Tkinter GUI and parameterized CRUD, and a Grin language interpreter with label resolution, branching and call-stack execution |
-| **Fake News Detection** | Python · scikit-learn | NLP classification pipeline with about 91% accuracy on a 10,000+ article dataset (see Experience) |
+| **Data Structures and Algorithms Labs** (Mar 2026) | C++ · GoogleTest · CMake | ArrayList, LinkedList, circular queue, QueueStack and sorting algorithms using object-oriented design, tested with GoogleTest through CMake |
+| **Python Systems Projects** (Jun 2025) | Python · SQLite · Tkinter | A discrete-event alert propagation simulator, a SQLite-backed airport database engine with a Tkinter GUI and parameterized CRUD, and a Grin language interpreter with label resolution, branching and call-stack execution |
+| **Fake News Detection** | Python · scikit-learn · BERT | NLP pipeline where BERT reached about 91% accuracy on 10,000+ articles after a data leakage fix (see Experience) |
 | **DocTrack** | Android | A document-expiry tracker with login, local storage and alert notifications |
 | **Database Systems** | SQL · Python | Blood Bank and Library Automation systems with SQL-driven record, inventory, user and transaction management |
 
@@ -262,14 +282,14 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 ## 💼 Experience
 
 <details open>
-<summary><b>🔬 Undergraduate Research Assistant, VR & AI Systems</b> · UCI Calit2 SMART ITAC · Apr 2026 – Jun 2026 · Irvine, CA</summary>
+<summary><b>🔬 Undergraduate Research Assistant</b> · UCI Calit2 SMART ITAC · Apr 2026 – Jun 2026 · Irvine, CA</summary>
 <br>
 
 *SMART ITAC provides free energy efficiency assessments to small and medium manufacturers through the U.S. Department of Energy's Industrial Training and Assessment Center program, led by Professor GP Li.*
 
-- Built **VR simulations** in SimInsights HyperSkill for building energy assessments and data center cooling efficiency, applying ASHRAE and ISO standards
-- Developed **AI-agent reasoning workflows** on ITAC assessment data, ASHRAE guidelines, California building codes and ISO standards to give contextual simulation feedback
-- Built **backend pipelines** for agent evaluation, observability and simulation feedback
+- Built **4+ FastAPI endpoints** and Python pipelines with **Arize** for AI-agent evaluation and observability across **30+ test runs**
+- Developed **AI-agent monitoring with real-time feedback** flagging overheating, boundary violations and headset limits
+- Enhanced an **industrial VR simulation** in SimInsights HyperSkill on a team of 8, shrinking a file that was overheating VR headsets
 
 </details>
 
@@ -277,8 +297,9 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 <summary><b>📰 Data Science Research Intern, Fake News Detection</b> · 3E Worldwide (with CHARUSAT) · Jun 2025 – Jul 2025 · Remote</summary>
 <br>
 
-- Built an end-to-end **NLP classification pipeline** in Python with TF-IDF, n-gram modeling, Logistic Regression and Decision Tree classifiers, reaching **about 91% accuracy on 10,000+ articles**
-- Validated results with F1, precision-recall, ROC-AUC and 5-fold cross-validation, identified a **data leakage risk** in the original train/test split that had inflated accuracy, and documented the methodology in a research report
+- Built a Python **NLP pipeline** comparing TF-IDF classifiers (Logistic Regression, Decision Trees) with **BERT**, which reached **about 91% accuracy on 10,000+ articles**
+- Found a **data leakage bug** that had inflated accuracy to 100%, fixed it and re-validated with stratified 5-fold cross-validation and F1
+- Prototyped a **RAG pipeline** that retrieves the top 3–5 related articles as evidence for claim verification
 
 </details>
 
@@ -287,11 +308,10 @@ A full-stack AI fashion assistant that analyzes outfit images with Vertex AI vis
 <br>
 
 **Open-Source Development Intern** · BizzAppDev Systems Pvt. Ltd. · Jul 2023 – Aug 2023 · Remote
-- Contributed backend modules to an open-source Python/XML codebase on PostgreSQL, following modular design patterns and REST API conventions with a distributed team
+- Customized **3 backend modules** in the **Odoo ERP** framework (Python, XML, PostgreSQL) with business logic, views and tests
 
-**Software Development Intern** · SUPROS · Jun 2023 – Jul 2023 · Remote · Mentored by an ex-Microsoft / PayPal engineer
-- Built and tested software modules for community-facing applications, applying debugging, iterative refactoring and modular design
-- Translated feature requirements into engineering tasks and took part in code review cycles
+**Software Development Intern** · SUPROS · Jun 2023 – Jul 2023 · Remote
+- Built and tested software modules using test-driven debugging, refactoring and modular design
 
 **Technology & Data Analytics Intern** · cult.fit / Samsonite Projects · Jul 2023 · Remote
 - Prototyped a mobile wellness app in Thunkable with onboarding, goal tracking and accessibility-first UX
@@ -338,7 +358,7 @@ B.S. Computer Science, Intelligent Systems specialization · Minor in Statistics
 
 ## 🌟 Leadership and Community
 
-- 🧑‍🏫 **Learning Assistant, ICS 31: Introduction to Programming, UC Irvine** (Sep 2026 – Present): Support 30+ students in introductory Python through office hours, concept explanations and code feedback. Completed UCI CLAP training
+- 🧑‍🏫 **Learning Assistant, ICS 31: Introduction to Programming, UC Irvine** (Sep 2026 – Present): Support 30+ students in ICS 31 (Python) through office hours, lab help and code feedback, 6 hours a week. Completed UCI CLAP training
 - 🎨 **Adobe Student Ambassador** (Aug 2026 – Present): Promote creative AI and design tools in UCI's CS community
 - 🚩 **Team Lead, ZotHacks 2026:** Led a first-time hackathon team to build and deploy ZotStudy
 - 🐾 **Animal Care and Social Media Lead, UCI ACC:** Grew the Instagram account to about 15.3K average interactions over 14 months
